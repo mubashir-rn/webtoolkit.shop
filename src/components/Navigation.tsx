@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { PointerGlowButton } from '@/components/ui/pointer-glow-button';
 
 const navItems = [
   { label: 'Home', href: '#home' },
@@ -71,12 +72,12 @@ const Navigation = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4 }}
               >
-                <Button 
+                <PointerGlowButton
                   onClick={() => scrollToSection('#contact')}
-                  className="bg-primary hover:bg-primary/90 glow-primary"
+                  className="bg-primary hover:bg-primary/90"
                 >
                   Hire Me
-                </Button>
+                </PointerGlowButton>
               </motion.div>
             </div>
 
@@ -111,13 +112,12 @@ const Navigation = () => {
                   {item.label}
                 </button>
               ))}
-              <Button 
+              <PointerGlowButton 
                 onClick={() => scrollToSection('#contact')}
-                size="lg"
-                className="bg-primary hover:bg-primary/90 glow-primary"
+                className="bg-primary hover:bg-primary/90"
               >
                 Hire Me
-              </Button>
+              </PointerGlowButton>
             </div>
           </motion.div>
         )}

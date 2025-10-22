@@ -71,7 +71,9 @@ const Contact = () => {
                   </div>
                   <div>
                     <div className="font-semibold mb-1">Email</div>
-                    <div className="text-muted-foreground">contact@yourportfolio.com</div>
+                    <a href="mailto:mbsirsakar5@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                      mbsirsakar5@gmail.com
+                    </a>
                   </div>
                 </div>
 
@@ -81,7 +83,9 @@ const Contact = () => {
                   </div>
                   <div>
                     <div className="font-semibold mb-1">Phone</div>
-                    <div className="text-muted-foreground">+1 (555) 123-4567</div>
+                    <a href="tel:+923495656254" className="text-muted-foreground hover:text-secondary transition-colors">
+                      +92 349 565 6254
+                    </a>
                   </div>
                 </div>
 

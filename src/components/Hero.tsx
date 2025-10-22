@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
+import { PointerGlowButton } from '@/components/ui/pointer-glow-button';
 import { ArrowRight } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.jpg';
 
@@ -57,14 +58,13 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            <Button 
-              size="lg" 
-              className="bg-primary hover:bg-primary/90 glow-primary transition-all duration-300"
+            <PointerGlowButton 
               onClick={() => scrollToSection('contact')}
+              className="bg-primary hover:bg-primary/90 transition-all duration-300"
             >
               Start a Project
               <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
+            </PointerGlowButton>
             <Button 
               size="lg" 
               variant="outline"

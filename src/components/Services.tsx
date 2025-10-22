@@ -78,9 +78,19 @@ const Services = () => {
                 whileHover={{ y: -8, transition: { duration: 0.2 } }}
                 className="glass rounded-2xl p-6 hover:shadow-2xl transition-all duration-300 group"
               >
-                <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
-                  <Icon className="h-7 w-7 text-white" />
-                </div>
+                <motion.div
+                  className={`w-14 h-14 rounded-xl bg-gradient-to-br ${service.gradient} flex items-center justify-center mb-4 transition-transform duration-300`}
+                  animate={{ y: [0, -4, 0], rotate: [0, 4, -4, 0] }}
+                  transition={{ duration: 3 + index * 0.2, repeat: Infinity, ease: 'easeInOut' }}
+                  whileHover={{ scale: 1.1 }}
+               >
+                  <motion.div
+                    animate={{ rotate: [0, 8, -8, 0] }}
+                    transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
+                  >
+                    <Icon className="h-7 w-7 text-white drop-shadow-md" />
+                  </motion.div>
+                </motion.div>
                 <h3 className="text-xl font-bold mb-3">{service.title}</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   {service.description}
